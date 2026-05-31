@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compliance Landing Page</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header>
+        <nav>
+
+            <div class="logo">
+                <img src="assets/Logo.png" alt="Logo">
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#" class="active">Home</a></li>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Our Services</a></li>
+                <li><a href="#">Pricing</a></li>
+                <li><a href="#">FAQ</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+
+            <div class="menu-toggle" onclick="openMenu()">
+                ☰
+            </div>
+
+            <button class="contact-btn">
+                Contact Us
+            </button>
+
+        </nav>
+    </header>
+
+    <!-- ================= HERO SECTION ================= -->
+
+    <section class="hero">
+
+        <div class="hero-container">
+
+            <div class="hero-content">
+
+                <h1>
+                    Simplifying
+                    <span>Compliance</span>
+                    For Research Analysts
+                </h1>
+
+                <p>
+                    Stay Focused On Your Insights—We'll Handle The Compliance.
+                    Our Expert Solutions Ensure Your Research Practices Meet
+                    Every Regulatory Requirement With Confidence And Ease.
+                </p>
+
+                <ul class="hero-list">
+
+                    <li>
+                        <img src="assets/check-sign.png" alt="">
+                        End-To-End Compliance Support
+                    </li>
+
+                    <li>
+                        <img src="assets/check-sign.png" alt="">
+                        Regulatory Filings Made Simple
+                    </li>
+
+                    <li>
+                        <img src="assets/check-sign.png" alt="">
+                        Tailored Solutions For Independent Analysts & Firms
+                    </li>
+
+                </ul>
+
+                <div class="hero-buttons">
+
+                    <a href="#" class="primary-btn">
+                        Get Started
+                    </a>
+
+                    <a href="#" class="secondary-btn">
+                        Book A Consultation
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="hero-image">
+                <img src="assets/Banner Image.png" alt="Banner Image">
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= SECTION 2 ================= -->
+
+    <section class="compliance">
+
+        <div class="compliance-container">
+
+            <div class="compliance-header">
+
+                <h2>
+                    Why <span>Compliance Matters</span><br>
+                    For Research Analysts
+                </h2>
+
+                <p>
+                    In Today's Regulatory Environment, Even A Small Oversight Can
+                    Lead To Penalties, Reputational Risks, And Loss Of Client Trust.
+                    We Help Research Analysts And Firms Navigate Complex Compliance
+                    Requirements So They Can Focus On Delivering High-Quality
+                    Research Without Worry.
+                </p>
+
+            </div>
+
+            <div class="compliance-content">
+
+                <div class="left-side">
+                    <img src="assets/Section2-Image.png" alt="Section Illustration">
+                </div>
+
+                <div class="right-side">
+
+                    <div class="feature-card">
+
+                        <div class="card-top">
+                            <div class="card-icon">
+                                <img src="assets/Regulatory Clarity.png" alt="">
+                            </div>
+
+                            <h3>Regulatory Clarity</h3>
+                        </div>
+
+                        <p>
+                            We Decode Complex Compliance Rules Into Simple,
+                            Actionable Steps.
+                        </p>
+
+                    </div>
+
+                    <div class="feature-card">
+
+                        <div class="card-top">
+                            <div class="card-icon">
+                                <img src="assets/Hassle-Free Filings Clarity.png" alt="">
+                            </div>
+
+                            <h3>Hassle-Free Filings Clarity</h3>
+                        </div>
+
+                        <p>
+                            From Registration To Ongoing Reporting—We Manage It
+                            End-To-End.
+                        </p>
+
+                    </div>
+
+                    <div class="feature-card">
+
+                        <div class="card-top">
+                            <div class="card-icon">
+                                <img src="assets/Risk Protection.png" alt="">
+                            </div>
+
+                            <h3>Risk Protection</h3>
+                        </div>
+
+                        <p>
+                            Stay Ahead Of Audits, Inspections, And Compliance Gaps
+                            With Proactive Support.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= MOBILE / TABLET MENU ================= -->
+
+    <div class="tablet-menu" id="mobileMenu">
+
+        <div class="tablet-menu-header">
+
+            <img src="assets/Logo.png" alt="Logo">
+
+            <span class="close-menu" onclick="closeMenu()">✕</span>
+
+        </div>
+
+        <ul>
+
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Our Services</a></li>
+            <li><a href="#">Pricing</a></li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Contact</a></li>
+
+        </ul>
+
+        <button>Contact Us</button>
+
+    </div>
+
+    <script>
+        function openMenu() {
+            document.getElementById("mobileMenu").classList.add("active");
+        }
+
+        function closeMenu() {
+            document.getElementById("mobileMenu").classList.remove("active");
+        }
+    </script>
+
+</body>
+</html>
+
